@@ -6,6 +6,8 @@ import { DEF, LANGS } from "@/lib/i18n";
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
   for (const l of LANGS.slice(1)) if (pathname === `/${l}` || pathname.startsWith(`/${l}/`)) return NextResponse.next();
+  // the link-preview image is generated under /<def>/opengraph-image… — serve it as is
+  if (pathname.startsWith(`/${DEF}/opengraph-image`)) return NextResponse.next();
   if (pathname === `/${DEF}` || pathname.startsWith(`/${DEF}/`)) {
     const url = req.nextUrl.clone();
     url.pathname = pathname.slice(DEF.length + 1) || "/";
