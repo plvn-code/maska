@@ -1,0 +1,2211 @@
+{
+ "products": [
+  {
+   "slug": "palto-kashemir-membrana",
+   "cat": "coats",
+   "fabric": "cashmere",
+   "name": {
+    "ru": "Довге пальто з кашеміру на мембрані"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Розкіш, що відчувається в деталях: м’який кашемір, вишуканий силует і мембрана, що дає додатковий захист від вітру та вологи. Пальто поза часом — luxury, made to last."
+   },
+   "details": [
+    {
+     "ru": "Кашемір Loro Piana"
+    },
+    {
+     "ru": "Мембранна основа"
+    },
+    {
+     "ru": "Довжина максі"
+    },
+    {
+     "ru": "Деталі та замовлення — у Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DgXvJAfI9Tb_0",
+      "DgXvrMkouLo_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DgXvJAfI9Tb_0",
+    "DgXvrMkouLo_0"
+   ],
+   "source": "DgXvJAfI9Tb",
+   "date": "2026-11-30",
+   "isNew": true
+  },
+  {
+   "slug": "palto-kashemir-sire",
+   "cat": "coats",
+   "fabric": "cashmere",
+   "name": {
+    "ru": "Пальто з натурального кашеміру"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Колекція пальто з натурального кашеміру: вільний силует, пояс і лаконічний комір. Є в наявності — або відшиємо за вашими замірами."
+   },
+   "details": [
+    {
+     "ru": "Натуральний кашемір"
+    },
+    {
+     "ru": "Пояс у комплекті"
+    },
+    {
+     "ru": "В наявності"
+    },
+    {
+     "ru": "Можемо відшити за вашими замірами"
+    }
+   ],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Графіт"
+     },
+     "hex": "#8e8e8b",
+     "photos": [
+      "De-PUmJIIux_0",
+      "De-Q0x3oxXJ_0"
+     ]
+    }
+   ],
+   "photos": [
+    "De-PUmJIIux_0",
+    "De-Q0x3oxXJ_0"
+   ],
+   "source": "De-QsBaIe3t",
+   "date": "2026-10-26",
+   "isNew": false
+  },
+  {
+   "slug": "palto-kashemir-maxi",
+   "cat": "coats",
+   "fabric": "cashmere",
+   "name": {
+    "ru": "Кашемірове пальто максі"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Пальто максі зі 100% кашеміру — об’ємні лацкани, хлястики на рукавах і вільний силует, що рухається разом з вами."
+   },
+   "details": [
+    {
+     "ru": "100% кашемір"
+    },
+    {
+     "ru": "Довжина maxi"
+    },
+    {
+     "ru": "Хлястики з пряжками на рукавах"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Темно-синій"
+     },
+     "hex": "#1d2433",
+     "photos": [
+      "Ddt1mniCCAJ_2",
+      "Ddt1mniCCAJ_1",
+      "Ddt1mniCCAJ_3",
+      "Ddt1mniCCAJ_0",
+      "Ddt2IVoCNms_0"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddt1mniCCAJ_2",
+    "Ddt1mniCCAJ_1",
+    "Ddt1mniCCAJ_3",
+    "Ddt1mniCCAJ_0",
+    "Ddt2IVoCNms_0"
+   ],
+   "source": "Ddt1mniCCAJ",
+   "date": "2026-09-25",
+   "isNew": false
+  },
+  {
+   "slug": "trench-pudra",
+   "cat": "coats",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Тренч MasKa кольору пудри"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "MasKa Trench — позачасова елегантність, визначена деталями: об’ємні рукави, кокетка, погони та пояс, що формує силует."
+   },
+   "details": [
+    {
+     "ru": "Oversize-силует"
+    },
+    {
+     "ru": "Пояс і хлястики на манжетах"
+    },
+    {
+     "ru": "Індивідуальний пошив за вашими параметрами"
+    }
+   ],
+   "colors": [
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Пудра"
+     },
+     "hex": "#e6b9b7",
+     "photos": [
+      "DfUGI9go0Vu_0",
+      "DfKLYF5ICGC_f6",
+      "DfKLYF5ICGC_f3",
+      "DfUGBUKoGNS_0",
+      "DfKLYF5ICGC_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfUGI9go0Vu_0",
+    "DfKLYF5ICGC_f6",
+    "DfKLYF5ICGC_f3",
+    "DfUGBUKoGNS_0",
+    "DfKLYF5ICGC_f9"
+   ],
+   "source": "DfUGI9go0Vu",
+   "date": "2026-11-04",
+   "isNew": false
+  },
+  {
+   "slug": "trench-bezh",
+   "cat": "coats",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Тренч MasKa"
+   },
+   "price": 11500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Тренч про чисті лінії, правильний силует і effortless elegance. Доступний у декількох відтінках."
+   },
+   "details": [
+    {
+     "ru": "Довжина міді"
+    },
+    {
+     "ru": "Пояс у комплекті"
+    },
+    {
+     "ru": "Інші відтінки — уточнюйте в Direct"
+    },
+    {
+     "ru": "Індивідуальний пошив за вашими параметрами"
+    }
+   ],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевий"
+     },
+     "hex": "#d9c4a6",
+     "photos": [
+      "Dcs9CBbiMQr_0",
+      "DcvDkHqIu_J_0"
+     ]
+    }
+   ],
+   "photos": [
+    "Dcs9CBbiMQr_0",
+    "DcvDkHqIu_J_0"
+   ],
+   "source": "Dcs9CBbiMQr",
+   "date": "2026-08-31",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-shkira-shorty",
+   "cat": "jackets",
+   "fabric": "leather",
+   "name": {
+    "ru": "Коротка шкіряна куртка з шортами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Естетика шкіри, бездоганний крій і акцент на деталях. Коротка шкіряна куртка в поєднанні з шортами — сучасна жіночність, впевненість і effortless luxury."
+   },
+   "details": [
+    {
+     "ru": "Куртка + шорти"
+    },
+    {
+     "ru": "Деталі та замовлення — у Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DgfMubcOL7i_0",
+      "DgfNfLLuAer_0",
+      "DgfNn78OzIU_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DgfMubcOL7i_0",
+    "DgfNfLLuAer_0",
+    "DgfNn78OzIU_0"
+   ],
+   "source": "DgfNn78OzIU",
+   "date": "2026-12-03",
+   "isNew": true
+  },
+  {
+   "slug": "puhovyk-chervonyi",
+   "cat": "jackets",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Пуховик з поясом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Winter hits different. Об’ємний пуховик з високим коміром, капюшоном і поясом — теплий, яскравий і з чітким силуетом."
+   },
+   "details": [
+    {
+     "ru": "Капюшон і високий комір"
+    },
+    {
+     "ru": "Пояс на талії"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b11a1f",
+     "photos": [
+      "Df9lK8boz6z_0",
+      "Df9lVidoSQy_0"
+     ]
+    }
+   ],
+   "photos": [
+    "Df9lK8boz6z_0",
+    "Df9lVidoSQy_0"
+   ],
+   "source": "Df9lK8boz6z",
+   "date": "2026-11-20",
+   "isNew": true
+  },
+  {
+   "slug": "kostium-burgundy-shkira",
+   "cat": "jackets",
+   "fabric": "leather",
+   "name": {
+    "ru": "Шкіряний сет кольору бургунді"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "The art of sophistication: об’ємна куртка-бомбер, топ-бра та спідниця максі з розрізом — образ, у якому шкіра звучить м’яко і глибоко."
+   },
+   "details": [
+    {
+     "ru": "Куртка, топ і спідниця максі"
+    },
+    {
+     "ru": "Речі можна замовити окремо — напишіть у Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "burgundy",
+     "name": {
+      "ru": "Бургунді"
+     },
+     "hex": "#4b1e2b",
+     "photos": [
+      "DfmzCumo6Fd_0",
+      "DfmzNRkoiPS_f4",
+      "DfmzNRkoiPS_f7",
+      "DfmzNRkoiPS_0",
+      "DfmzNRkoiPS_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "DfmzCumo6Fd_0",
+    "DfmzNRkoiPS_f4",
+    "DfmzNRkoiPS_f7",
+    "DfmzNRkoiPS_0",
+    "DfmzNRkoiPS_f2"
+   ],
+   "source": "DfmzNRkoiPS",
+   "date": "2026-11-11",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-reptyliia",
+   "cat": "jackets",
+   "fabric": "leather",
+   "name": {
+    "ru": "Куртка з екошкіри «Рептилія»"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Quiet confidence, rendered in texture. Куртка з фактурної екошкіри «Рептилія» з поясом — силует, що залишається поза часом. Пасує і до спідниці з тієї ж колекції, і до дениму."
+   },
+   "details": [
+    {
+     "ru": "Фактурна екошкіра «Рептилія»"
+    },
+    {
+     "ru": "Пояс у комплекті"
+    },
+    {
+     "ru": "Кольори: чорний · молочний · шоколадний"
+    },
+    {
+     "ru": "Розміри XS–XL"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdpJzqfo5X3_0",
+      "DdpKgynIf9p_0",
+      "DdpKDpVotIL_0"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколадний"
+     },
+     "hex": "#4a2e25",
+     "photos": [
+      "DeyuEimoZv4_0",
+      "DeyuL1AIQse_0",
+      "DeyuIisII93_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DdpJzqfo5X3_0",
+    "DdpKgynIf9p_0",
+    "DdpKDpVotIL_0",
+    "DeyuEimoZv4_0",
+    "DeyuL1AIQse_0",
+    "DeyuIisII93_0"
+   ],
+   "source": "DdpJzqfo5X3",
+   "date": "2026-10-22",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-hliantseva",
+   "cat": "jackets",
+   "fabric": "leather",
+   "name": {
+    "ru": "Глянцева куртка oversize"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "New collection by MasKa: глянцева куртка з об’ємними рукавами та високим коміром. З топом і спідницею максі — вечірній образ, з денимом — щоденний."
+   },
+   "details": [
+    {
+     "ru": "Глянцева екошкіра"
+    },
+    {
+     "ru": "Об’ємні рукави, високий комір"
+    },
+    {
+     "ru": "Деталі — у Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DemmM5VIgVH_0",
+      "Deml3qNIHjj_0",
+      "DemmG2ho2Gh_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DemmM5VIgVH_0",
+    "Deml3qNIHjj_0",
+    "DemmG2ho2Gh_0"
+   ],
+   "source": "DemmM5VIgVH",
+   "date": "2026-10-17",
+   "isNew": false
+  },
+  {
+   "slug": "parka-kashemir",
+   "cat": "jackets",
+   "fabric": "cashmere",
+   "name": {
+    "ru": "Кашемірова парка"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Кашемірова парка з поясом на талії — образ разом із кашеміровою спідницею та светром. Тепло, м’яко і дуже елегантно."
+   },
+   "details": [
+    {
+     "ru": "Кашемір"
+    },
+    {
+     "ru": "Пояс на талії"
+    },
+    {
+     "ru": "В образі: кашемірова спідниця і светр"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#efe9df",
+     "photos": [
+      "DdRhEKvoNzE_0",
+      "DdLX4azIh48_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DdRhEKvoNzE_0",
+    "DdLX4azIh48_0"
+   ],
+   "source": "DdRhEKvoNzE",
+   "date": "2026-09-14",
+   "isNew": false
+  },
+  {
+   "slug": "zhaket-maxi-makrame",
+   "cat": "suits",
+   "fabric": "suiting",
+   "name": {
+    "ru": "Жакет і спідниця максі макраме"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Жакет — елегантність у кожній деталі: вишуканий силует і бездоганна посадка. Спідниця максі макраме — витончена фактура і жіночність у кожному русі."
+   },
+   "details": [
+    {
+     "ru": "Жакет з поясом"
+    },
+    {
+     "ru": "Спідниця максі з макраме"
+    },
+    {
+     "ru": "Замовлення — у Direct"
+    },
+    {
+     "ru": "Made in Ukraine"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DgvHvPFo62b_0",
+      "DgvIKuoIYiD_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DgvHvPFo62b_0",
+    "DgvIKuoIYiD_0"
+   ],
+   "source": "DgvIKuoIYiD",
+   "date": "2026-12-09",
+   "isNew": true
+  },
+  {
+   "slug": "kostium-red",
+   "cat": "suits",
+   "fabric": "suiting",
+   "name": {
+    "ru": "Жакет і спідниця з розрізом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Red, redefined. Червоний поза правилами: архітектурний жакет на блискавці з баскою, спідниця з високим розрізом — силует, що говорить раніше за вас."
+   },
+   "details": [
+    {
+     "ru": "Жакет на блискавці з баскою"
+    },
+    {
+     "ru": "Спідниця максі з розрізом"
+    },
+    {
+     "ru": "Індивідуальний пошив за вашими параметрами"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b11a1f",
+     "photos": [
+      "DgItMD-oSBl_0",
+      "DgItPRQoPl0_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DgItMD-oSBl_0",
+    "DgItPRQoPl0_0"
+   ],
+   "source": "DgItJnToRY4",
+   "date": "2026-11-24",
+   "isNew": true
+  },
+  {
+   "slug": "blazer-kashemir-burgundy",
+   "cat": "suits",
+   "fabric": "cashmere",
+   "name": {
+    "ru": "Двобортний блейзер oversize"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "The art of sophistication: бездоганний oversize у поєднанні кашеміру та вовни. Вишукана фактура, вільний силует і позачасова елегантність — блейзер, що формує настрій образу."
+   },
+   "details": [
+    {
+     "ru": "Кашемір і вовна"
+    },
+    {
+     "ru": "Двобортна застібка"
+    },
+    {
+     "ru": "Носити як жакет або міні-сукню"
+    },
+    {
+     "ru": "Індивідуальний пошив за вашими параметрами"
+    }
+   ],
+   "colors": [
+    {
+     "id": "burgundy",
+     "name": {
+      "ru": "Бургунді"
+     },
+     "hex": "#4b1e2b",
+     "photos": [
+      "Df61VQTIN8k_0",
+      "Df61Y5UIvj__0",
+      "Df6zfzSoxn0_0"
+     ]
+    }
+   ],
+   "photos": [
+    "Df61VQTIN8k_0",
+    "Df61Y5UIvj__0",
+    "Df6zfzSoxn0_0"
+   ],
+   "source": "Df61Y5UIvj_",
+   "date": "2026-11-19",
+   "isNew": true
+  },
+  {
+   "slug": "kostium-pudra",
+   "cat": "suits",
+   "fabric": "suiting",
+   "name": {
+    "ru": "Костюм з баскою"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Силует, що говорить сам за себе: жакет на блискавці з баскою і брюки кльош. Жіночність у кожній лінії, бездоганний крій і витончений відтінок пудри."
+   },
+   "details": [
+    {
+     "ru": "Жакет з баскою + брюки кльош"
+    },
+    {
+     "ru": "Доступний у різних кольорах"
+    },
+    {
+     "ru": "Для замовлення — у Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "powder",
+     "name": {
+      "ru": "Пудра"
+     },
+     "hex": "#c9a19c",
+     "photos": [
+      "DfcJgjht9pT_0",
+      "DfcJokGN1IR_0",
+      "DfcJm7vNiqm_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DfcJgjht9pT_0",
+    "DfcJokGN1IR_0",
+    "DfcJm7vNiqm_0"
+   ],
+   "source": "DfcJokGN1IR",
+   "date": "2026-11-07",
+   "isNew": false
+  },
+  {
+   "slug": "zhaket-spidnytsia-chocolate",
+   "cat": "suits",
+   "fabric": "suiting",
+   "name": {
+    "ru": "Жакет і міні-спідниця"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Quiet power. Tailored in chocolate. Подовжений жакет з поясом і міні-спідниця в глибокому шоколадному відтінку."
+   },
+   "details": [
+    {
+     "ru": "Жакет з поясом"
+    },
+    {
+     "ru": "Міні-спідниця"
+    },
+    {
+     "ru": "Індивідуальний пошив за вашими параметрами"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2e25",
+     "photos": [
+      "DeJ-qm1M5Yt_0",
+      "DeJ-n4PMXQE_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DeJ-qm1M5Yt_0",
+    "DeJ-n4PMXQE_0"
+   ],
+   "source": "DeJ-qm1M5Yt",
+   "date": "2026-10-06",
+   "isNew": false
+  },
+  {
+   "slug": "zhaket-oversize-palazzo",
+   "cat": "suits",
+   "fabric": "suiting",
+   "name": {
+    "ru": "Жакет oversize і палаццо"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "id": "jacket",
+     "name": {
+      "ru": "Жакет oversize"
+     },
+     "price": 9990,
+     "old": null,
+     "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    },
+    {
+     "id": "palazzo",
+     "name": {
+      "ru": "Брюки палаццо"
+     },
+     "price": 4500,
+     "old": null,
+     "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Бездоганний крій, преміальна посадка і той самий образ, який працює завжди: жакет oversize і широкі палаццо."
+   },
+   "details": [
+    {
+     "ru": "XS–XXL"
+    },
+    {
+     "ru": "Пошив за вашими параметрами"
+    },
+    {
+     "ru": "Worldwide shipping"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2e25",
+     "photos": [
+      "Ddgiei5ouxe_0",
+      "Ddgiei5ouxe_f1",
+      "Ddgiei5ouxe_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddgiei5ouxe_0",
+    "Ddgiei5ouxe_f1",
+    "Ddgiei5ouxe_f9"
+   ],
+   "source": "DdbGKDqotYm",
+   "date": "2026-09-20",
+   "isNew": false
+  },
+  {
+   "slug": "zhaket-sorochka-briuky",
+   "cat": "suits",
+   "fabric": "suiting",
+   "name": {
+    "ru": "Жакет, мереживна сорочка і брюки"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "id": "jacket",
+     "name": {
+      "ru": "Жакет"
+     },
+     "price": 9990,
+     "old": null,
+     "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    },
+    {
+     "id": "shirt",
+     "name": {
+      "ru": "Сорочка"
+     },
+     "price": 5990,
+     "old": null,
+     "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    },
+    {
+     "id": "trousers",
+     "name": {
+      "ru": "Брюки"
+     },
+     "price": 4500,
+     "old": null,
+     "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Quiet luxury, який не потребує зайвих слів: жакет вільного крою, мереживна сорочка з високим коміром і прямі брюки."
+   },
+   "details": [
+    {
+     "ru": "Можна замовити весь образ або окремі речі"
+    },
+    {
+     "ru": "Worldwide shopping"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mocha",
+     "name": {
+      "ru": "Мокко"
+     },
+     "hex": "#7d6458",
+     "photos": [
+      "DdTxDOioJSv_0",
+      "DdTa2Zhoz_6_f4",
+      "DdTa2Zhoz_6_f0",
+      "DdTa2Zhoz_6_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DdTxDOioJSv_0",
+    "DdTa2Zhoz_6_f4",
+    "DdTa2Zhoz_6_f0",
+    "DdTa2Zhoz_6_f7"
+   ],
+   "source": "DdTxDOioJSv",
+   "date": "2026-09-15",
+   "isNew": false
+  },
+  {
+   "slug": "bazovyi-set",
+   "cat": "suits",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Базовий сет: куртка, топ і брюки-банани"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Мастхев сезону: легка та затишна куртка, лаконічний топ і стильні брюки-банани з високою посадкою."
+   },
+   "details": [
+    {
+     "ru": "Куртка + топ + брюки"
+    },
+    {
+     "ru": "Брюки-банани з високою посадкою"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#efe9df",
+     "photos": [
+      "DdXGn1qo_nH_0",
+      "DdWLehaIDFH_f2",
+      "DdXGZ92IhF5_0",
+      "DdWLehaIDFH_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DdXGn1qo_nH_0",
+    "DdWLehaIDFH_f2",
+    "DdXGZ92IhF5_0",
+    "DdWLehaIDFH_f6"
+   ],
+   "source": "DdXGn1qo_nH",
+   "date": "2026-09-16",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-lion-chornyi",
+   "cat": "suits",
+   "fabric": "linen",
+   "name": {
+    "ru": "Лляний костюм з жакетом oversize"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "id": "jacket",
+     "name": {
+      "ru": "Жакет oversize"
+     },
+     "price": 9990,
+     "old": null,
+     "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    },
+    {
+     "id": "trousers",
+     "name": {
+      "ru": "Брюки"
+     },
+     "price": 4990,
+     "old": null,
+     "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Літній лляний костюм: вільний крій, oversize жакет і штани на високій посадці."
+   },
+   "details": [
+    {
+     "ru": "100% льон"
+    },
+    {
+     "ru": "Можливе пошиття за вашим зростом і параметрами"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DaYraLUosRT_0",
+      "DaQSg8lq9NR_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DaYraLUosRT_0",
+    "DaQSg8lq9NR_0"
+   ],
+   "source": "DaYraLUosRT",
+   "date": "2026-07-04",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-lion-zhylet",
+   "cat": "suits",
+   "fabric": "linen",
+   "name": {
+    "ru": "Лляний костюм з жилетом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "id": "vest",
+     "name": {
+      "ru": "Жилет"
+     },
+     "price": 4990,
+     "old": null,
+     "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    },
+    {
+     "id": "trousers",
+     "name": {
+      "ru": "Брюки"
+     },
+     "price": 4500,
+     "old": null,
+     "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Льняний костюм by MasKa: жилет на ґудзиках і широкі брюки зі стрілками. Доступний у різних кольорах."
+   },
+   "details": [
+    {
+     "ru": "Льон"
+    },
+    {
+     "ru": "Доступний у різних кольорах"
+    },
+    {
+     "ru": "Індивідуальний пошив за вашими параметрами"
+    }
+   ],
+   "colors": [
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожевий"
+     },
+     "hex": "#e6b9b7",
+     "photos": [
+      "DbP1zkYI0v9_0",
+      "DbDTXnZI13F_f3",
+      "DbDTXnZI13F_f2",
+      "DbDTXnZI13F_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DbP1zkYI0v9_0",
+    "DbDTXnZI13F_f3",
+    "DbDTXnZI13F_f2",
+    "DbDTXnZI13F_f9"
+   ],
+   "source": "DbP1zkYI0v9",
+   "date": "2026-07-26",
+   "isNew": false
+  },
+  {
+   "slug": "zhylet-shorty-lion",
+   "cat": "suits",
+   "fabric": "linen",
+   "name": {
+    "ru": "Лляний жилет і шорти"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Поєднання комфорту, жіночності та бездоганного крою: жилет на ґудзиках і шорти з високою посадкою. Великий вибір кольорів."
+   },
+   "details": [
+    {
+     "ru": "Розміри XS–XXL"
+    },
+    {
+     "ru": "Великий вибір кольорів"
+    },
+    {
+     "ru": "Індивідуальний відшив за вашим запитом"
+    }
+   ],
+   "colors": [
+    {
+     "id": "sand",
+     "name": {
+      "ru": "Пісочний"
+     },
+     "hex": "#e3d6c0",
+     "photos": [
+      "DbSnLrxIjls_0",
+      "DbSnLrxIjls_f0",
+      "DbSnLrxIjls_f8",
+      "DbSnLrxIjls_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DbSnLrxIjls_0",
+    "DbSnLrxIjls_f0",
+    "DbSnLrxIjls_f8",
+    "DbSnLrxIjls_f3"
+   ],
+   "source": "DbSnLrxIjls",
+   "date": "2026-07-27",
+   "isNew": false
+  },
+  {
+   "slug": "suknia-uteplena",
+   "cat": "dresses",
+   "fabric": "suiting",
+   "name": {
+    "ru": "Сукня з утеплювачем"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Силует, у якому поєднуються архітектурність ліній і бездоганний комфорт. Сукня з утеплювачем — вишукана інтерпретація зимової елегантності."
+   },
+   "details": [
+    {
+     "ru": "Утеплювач"
+    },
+    {
+     "ru": "Об’ємні рукави, рельєфні шви"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2e25",
+     "photos": [
+      "Dg2rkC3owCg_0",
+      "Dg2rkC3owCg_f7",
+      "Dg2rkC3owCg_f9"
+     ]
+    },
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#efe9df",
+     "photos": [
+      "Dg2rkC3owCg_f4",
+      "Dg2rkC3owCg_f3",
+      "Dg2rkC3owCg_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "Dg2rkC3owCg_0",
+    "Dg2rkC3owCg_f7",
+    "Dg2rkC3owCg_f9",
+    "Dg2rkC3owCg_f4",
+    "Dg2rkC3owCg_f3",
+    "Dg2rkC3owCg_f2"
+   ],
+   "source": "Dg2rkC3owCg",
+   "date": "2026-12-12",
+   "isNew": true
+  },
+  {
+   "slug": "dzhynsova-minisuknia",
+   "cat": "dresses",
+   "fabric": "denim",
+   "name": {
+    "ru": "Джинсова мінісукня"
+   },
+   "price": 5500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Джинсова сукня MasKa з чіткою талією та об’ємними рукавами. Всі розміри в наявності."
+   },
+   "details": [
+    {
+     "ru": "100% бавовна"
+    },
+    {
+     "ru": "Кольори: чорний · молоко · беж · червоний · блакитний · рожевий"
+    },
+    {
+     "ru": "Всі розміри в наявності"
+    }
+   ],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Беж"
+     },
+     "hex": "#d9c4a6",
+     "photos": [
+      "Df2hH31In5V_0",
+      "DfxLuqPoAlD_0",
+      "Dc_M4UFNP1R_f3",
+      "Dc_M4UFNP1R_f0",
+      "Dc0a9v3oFP1_0"
+     ]
+    }
+   ],
+   "photos": [
+    "Df2hH31In5V_0",
+    "DfxLuqPoAlD_0",
+    "Dc_M4UFNP1R_f3",
+    "Dc_M4UFNP1R_f0",
+    "Dc0a9v3oFP1_0"
+   ],
+   "source": "Df2hH31In5V",
+   "date": "2026-11-17",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-horoshok",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Сукня в міні горошок"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Сукні в міні горошок by MasKa — з рукавами-крильцями, поясом і воланом. У довжині максі та міні."
+   },
+   "details": [
+    {
+     "ru": "Довжина максі або міні"
+    },
+    {
+     "ru": "Пояс у комплекті"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DbqbnLdI8CJ_0",
+      "DbiYweMoHon_f3",
+      "DbiYweMoHon_f5",
+      "Db3RGkzoAd5_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DbqbnLdI8CJ_0",
+    "DbiYweMoHon_f3",
+    "DbiYweMoHon_f5",
+    "Db3RGkzoAd5_0"
+   ],
+   "source": "DbqbnLdI8CJ",
+   "date": "2026-08-10",
+   "isNew": false
+  },
+  {
+   "slug": "suknia-print",
+   "cat": "dresses",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Сукня максі з принтом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Сукні by MasKa на запах: V-виріз, рукави-ліхтарики, пояс і розріз. Доступні в різних кольорах і розмірах."
+   },
+   "details": [
+    {
+     "ru": "Довжина максі"
+    },
+    {
+     "ru": "Пояс на запах"
+    },
+    {
+     "ru": "Інші кольори — уточнюйте в Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#9cbbe0",
+     "photos": [
+      "Daxi822IONQ_0",
+      "Da-zUGMIGsL_0",
+      "Dak8fiPKeTq_f1"
+     ]
+    },
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Синій"
+     },
+     "hex": "#1d2433",
+     "photos": [
+      "Dak8fiPKeTq_f9",
+      "Dak8fiPKeTq_f3"
+     ]
+    },
+    {
+     "id": "orange",
+     "name": {
+      "ru": "Помаранчевий"
+     },
+     "hex": "#e0662a",
+     "photos": [
+      "Dak8fiPKeTq_f7",
+      "Dak8fiPKeTq_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "Daxi822IONQ_0",
+    "Da-zUGMIGsL_0",
+    "Dak8fiPKeTq_f1",
+    "Dak8fiPKeTq_f9",
+    "Dak8fiPKeTq_f3",
+    "Dak8fiPKeTq_f7",
+    "Dak8fiPKeTq_f6"
+   ],
+   "source": "Daxi822IONQ",
+   "date": "2026-07-19",
+   "isNew": false
+  },
+  {
+   "slug": "briuky-ekoshkira-rozrizy",
+   "cat": "bottoms",
+   "fabric": "leather",
+   "name": {
+    "ru": "Брюки з екошкіри з розрізами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "The art of silhouette: чорні брюки з екошкіри з розрізами — акцент, що робить образ сміливим і витонченим одночасно."
+   },
+   "details": [
+    {
+     "ru": "Екошкіра"
+    },
+    {
+     "ru": "Розрізи спереду"
+    },
+    {
+     "ru": "Колір: чорний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dgnxu37Owon_0",
+      "Dgnxr_NOXtl_0"
+     ]
+    }
+   ],
+   "photos": [
+    "Dgnxu37Owon_0",
+    "Dgnxr_NOXtl_0"
+   ],
+   "source": "Dgnxu37Owon",
+   "date": "2026-12-06",
+   "isNew": true
+  },
+  {
+   "slug": "spidnytsia-merezhyvo-shovk",
+   "cat": "bottoms",
+   "fabric": "lace",
+   "name": {
+    "ru": "Спідниця максі з мережива"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Шовк, делікатне мереживо і жіночність у кожному русі. Прозора спідниця максі — з грубими черевиками або на підборах."
+   },
+   "details": [
+    {
+     "ru": "Шовк і мереживо"
+    },
+    {
+     "ru": "Довжина максі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DgPi9ZBou6X_0",
+      "DgPjXVjI8ct_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DgPi9ZBou6X_0",
+    "DgPjXVjI8ct_0"
+   ],
+   "source": "DgPjXVjI8ct",
+   "date": "2026-11-27",
+   "isNew": true
+  },
+  {
+   "slug": "spidnytsia-reptyliia",
+   "cat": "bottoms",
+   "fabric": "leather",
+   "name": {
+    "ru": "Спідниця з екошкіри «Рептилія»"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Спідниця міді з фактурної екошкіри «Рептилія» з розрізом — у парі з курткою з тієї ж колекції."
+   },
+   "details": [
+    {
+     "ru": "Фактурна екошкіра «Рептилія»"
+    },
+    {
+     "ru": "Кольори: чорний · молочний · шоколадний"
+    },
+    {
+     "ru": "Розміри XS–XL"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdpKDpVotIL_0",
+      "DdpKgynIf9p_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DdpKDpVotIL_0",
+    "DdpKgynIf9p_0"
+   ],
+   "source": "DdpKDpVotIL",
+   "date": "2026-09-23",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-shyroki",
+   "cat": "bottoms",
+   "fabric": "denim",
+   "name": {
+    "ru": "Широкі джинси"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Широкі джинси з високою посадкою — база літнього образу з сорочкою з льону-вуалі та топом."
+   },
+   "details": [
+    {
+     "ru": "Висока посадка"
+    },
+    {
+     "ru": "Широкий крій"
+    }
+   ],
+   "colors": [
+    {
+     "id": "denim",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#a9c3dd",
+     "photos": [
+      "DcBYEQ6IfYM_f3",
+      "DcBYEQ6IfYM_f8",
+      "DcL3r_uoFtq_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DcBYEQ6IfYM_f3",
+    "DcBYEQ6IfYM_f8",
+    "DcL3r_uoFtq_0"
+   ],
+   "source": "DcX-C09oh8w",
+   "date": "2026-08-23",
+   "isNew": false
+  },
+  {
+   "slug": "dzhemper-moher",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Джемпер із мохеру"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Mohair knitwear: витончена база поза часом. Невагома текстура, м’який силует і бездоганна естетика."
+   },
+   "details": [
+    {
+     "ru": "Мохер"
+    },
+    {
+     "ru": "Кольори: молочний · чорний"
+    },
+    {
+     "ru": "Деталі та замовлення — у Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#efe9df",
+     "photos": [
+      "DegblxVoe1p_0",
+      "DegZHMroygD_0",
+      "DeR5CiuII2R_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DegblxVoe1p_0",
+    "DegZHMroygD_0",
+    "DeR5CiuII2R_0"
+   ],
+   "source": "DegblxVoe1p",
+   "date": "2026-10-15",
+   "isNew": false
+  },
+  {
+   "slug": "bluza-black-lace",
+   "cat": "knit",
+   "fabric": "lace",
+   "name": {
+    "ru": "Мереживна блуза"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Black lace: мереживо, яке говорить саме за себе. Витончена прозорість, чіткий силует і бездоганний total black."
+   },
+   "details": [
+    {
+     "ru": "Мереживо"
+    },
+    {
+     "ru": "Колір: чорний"
+    },
+    {
+     "ru": "Індивідуальне пошиття"
+    },
+    {
+     "ru": "Worldwide shopping"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dd6kpSXowIL_0",
+      "Dd6ksdLoCFV_0",
+      "Dd6kmJqoTUW_0"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd6kpSXowIL_0",
+    "Dd6ksdLoCFV_0",
+    "Dd6kmJqoTUW_0"
+   ],
+   "source": "Dd6ksdLoCFV",
+   "date": "2026-09-30",
+   "isNew": false
+  },
+  {
+   "slug": "sorochka-lion-vual",
+   "cat": "knit",
+   "fabric": "linen",
+   "name": {
+    "ru": "Сорочка з льону-вуалі"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Подовжена сорочка з льону-вуалі — легка, напівпрозора і дуже літня. В образі з топом і широкими джинсами."
+   },
+   "details": [
+    {
+     "ru": "Льон-вуаль"
+    },
+    {
+     "ru": "Подовжений крій"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DcX-C09oh8w_0",
+      "DcBYEQ6IfYM_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "DcX-C09oh8w_0",
+    "DcBYEQ6IfYM_f0"
+   ],
+   "source": "DcX-C09oh8w",
+   "date": "2026-08-23",
+   "isNew": false
+  }
+ ],
+ "fabrics": {
+  "cashmere": {
+   "ru": "Кашемір і вовна"
+  },
+  "leather": {
+   "ru": "Шкіра та екошкіра"
+  },
+  "suiting": {
+   "ru": "Костюмні тканини"
+  },
+  "linen": {
+   "ru": "Льон"
+  },
+  "denim": {
+   "ru": "Денім"
+  },
+  "lace": {
+   "ru": "Мереживо і шовк"
+  },
+  "knit": {
+   "ru": "Трикотаж"
+  },
+  "cotton": {
+   "ru": "Бавовна"
+  }
+ },
+ "cats": [
+  {
+   "id": "coats",
+   "name": {
+    "ru": "Пальто і тренчі"
+   },
+   "lead": {
+    "ru": "Кашемір, вовна, тренч-коттон"
+   },
+   "cover": "DgXvJAfI9Tb_0"
+  },
+  {
+   "id": "jackets",
+   "name": {
+    "ru": "Куртки"
+   },
+   "lead": {
+    "ru": "Шкіра, рептилія, пуховики"
+   },
+   "cover": "DfmzCumo6Fd_0"
+  },
+  {
+   "id": "suits",
+   "name": {
+    "ru": "Костюми і жакети"
+   },
+   "lead": {
+    "ru": "Жакети, сети, костюми з льону"
+   },
+   "cover": "DfcJgjht9pT_0"
+  },
+  {
+   "id": "dresses",
+   "name": {
+    "ru": "Сукні"
+   },
+   "lead": {
+    "ru": "Від міні до максі"
+   },
+   "cover": "Dg2rkC3owCg_0"
+  },
+  {
+   "id": "bottoms",
+   "name": {
+    "ru": "Спідниці та брюки"
+   },
+   "lead": {
+    "ru": "Максі, мереживо, екошкіра"
+   },
+   "cover": "Dgnxu37Owon_0"
+  },
+  {
+   "id": "knit",
+   "name": {
+    "ru": "Трикотаж і сорочки"
+   },
+   "lead": {
+    "ru": "Мохер, мереживо, льон"
+   },
+   "cover": "DegblxVoe1p_0"
+  }
+ ],
+ "ed": {
+  "DgXvJAfI9Tb_0": [
+   1328,
+   1760
+  ],
+  "DgItMD-oSBl_0": [
+   1328,
+   1760
+  ],
+  "Df61VQTIN8k_0": [
+   1328,
+   1760
+  ],
+  "DgvHvPFo62b_0": [
+   1328,
+   1760
+  ],
+  "DfcJgjht9pT_0": [
+   1328,
+   1760
+  ],
+  "DfUGI9go0Vu_0": [
+   1328,
+   1760
+  ],
+  "Ddt1mniCCAJ_1": [
+   1400,
+   1867
+  ],
+  "Ddt1mniCCAJ_2": [
+   1400,
+   1867
+  ],
+  "DfmzCumo6Fd_0": [
+   1328,
+   1600
+  ],
+  "Dgnxu37Owon_0": [
+   1328,
+   1760
+  ],
+  "DegblxVoe1p_0": [
+   1216,
+   1616
+  ],
+  "DeyuEimoZv4_0": [
+   1328,
+   1760
+  ],
+  "DdpJzqfo5X3_0": [
+   1400,
+   1867
+  ],
+  "Df9lK8boz6z_0": [
+   1400,
+   1867
+  ],
+  "Dg2rkC3owCg_0": [
+   720,
+   1280
+  ],
+  "DgPi9ZBou6X_0": [
+   1328,
+   1760
+  ],
+  "DgvIGCZo_Vl_0": [
+   1104,
+   1456
+  ],
+  "DgnxnVPO82o_0": [
+   1104,
+   1456
+  ],
+  "Df61Y5UIvj__0": [
+   1328,
+   1760
+  ],
+  "Df2hYlKoj4q_0": [
+   1104,
+   1456
+  ],
+  "DdTx6i2IKBi_0": [
+   1400,
+   1867
+  ],
+  "DgfMubcOL7i_0": [
+   1328,
+   1760
+  ],
+  "DemmM5VIgVH_0": [
+   1400,
+   1864
+  ],
+  "DeJ-qm1M5Yt_0": [
+   1400,
+   1867
+  ],
+  "DcvDTdXon5I_0": [
+   1400,
+   1867
+  ]
+ }
+}
