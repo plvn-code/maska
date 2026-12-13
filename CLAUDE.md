@@ -16,7 +16,7 @@
 - Favicon/OG: `scripts/brand.py "MasKa" "Ukrainian fashion brand · since 2016" DgXvJAfI9Tb_0 DgItMD-oSBl_0 DfmzCumo6Fd_0`
   (Bodoni woff2 in research/fonts).
 - Screenshots: `node ~/Desktop/_ig/cdpshot.mjs <url> <out.png> <width> [mobile=1]` (pass `0` for desktop).
-- Not deployed yet.
+- Live 2026-12-13: GitHub plvn-code/maska (public) + https://maskaua.vercel.app (Vlad's Vercel, project maskaua). Redeploy: `~/Desktop/_ig/ship.sh maska maska maskaua`.
 
 # Client store built on the shared shop template
 

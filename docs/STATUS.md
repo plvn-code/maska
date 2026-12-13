@@ -10,6 +10,9 @@
 - Pages: home, catalogue, product, about, info: як замовити, доставка і оплата, обмін і повернення, розміри та пошив,
   контакти. Reels: 4 muted loops. Favicon + link preview.
 
+## Live
+- https://maskaua.vercel.app (Vercel vladgogal, project maskaua) · GitHub https://github.com/plvn-code/maska (public). noindex until the real domain (`NEXT_PUBLIC_ALLOW_INDEXING=true`).
+
 ## Questions for the client
 1. Logo file (we set «MasKa» in Bodoni Moda, close to their serif logo with «2016»).
 2. Prices for the autumn–winter pieces (most captions have none) and current stock.
